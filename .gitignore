@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local calibration (machine specific)
+screen_calibration.json
+robot_calibration.json
+
+# NICO 3D model, downloaded by simulator.py on first run
+nico_upper_ukba.urdf
+mesh/
